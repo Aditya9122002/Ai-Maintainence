@@ -1,0 +1,29 @@
+id,name,type,site
+CH1,Chiller 1,chiller,Plant A
+CH2,Chiller 2,chiller,Plant A
+CH3,Chiller 3,chiller,Plant A
+CH4,Chiller 4,chiller,Plant A
+CH5,Chiller 5,chiller,Plant A
+CH6,Chiller 6,chiller,Plant A
+CH7,Chiller 7,chiller,Plant B
+CH8,Chiller 8,chiller,Plant A
+CH9,Chiller 9,chiller,Plant B
+PU1,Pump 1,pump,Plant B
+PU2,Pump 2,pump,Plant A
+PU3,Pump 3,pump,Plant A
+PU4,Pump 4,pump,Plant A
+PU5,Pump 5,pump,Plant A
+PU6,Pump 6,pump,Plant A
+MO1,Motor 1,electric motor,Plant B
+MO2,Motor 2,electric motor,Plant A
+MO3,Motor 3,electric motor,Plant A
+MO4,Motor 4,electric motor,Plant A
+MO5,Motor 5,electric motor,Plant B
+CO1,Compressor 1,compressor,Plant A
+CO2,Compressor 2,compressor,Plant A
+CO3,Compressor 3,compressor,Plant A
+CO4,Compressor 4,compressor,Plant B
+FA1,Fan 1,fan,Plant B
+FA2,Fan 2,fan,Plant B
+FA3,Fan 3,fan,Plant A
+FA4,Fan 4,fan,Plant A

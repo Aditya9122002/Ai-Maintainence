@@ -1,0 +1,43 @@
+equipment_type,failure_mode,action
+compressor,bearing damage,replace bearing
+compressor,bearing wear,replace bearing
+compressor,compressor stall,inspect and repair
+compressor,cooling system fault,inspect and repair
+compressor,damaged impeller,replace impeller
+compressor,damaged seals,replace mechanical seal
+compressor,eccentric impeller,replace impeller
+compressor,misalignment,realign and balance
+compressor,mounting fault,realign and balance
+compressor,unbalance,realign and balance
+compressor,valve fault,inspect and repair
+electric motor,bearing damage,replace bearing
+electric motor,brush(es) fault,inspect and repair
+electric motor,eccentric rotor fault,inspect and repair
+electric motor,insulation deterioration,inspect and repair
+electric motor,loss of input power phase,inspect and repair
+electric motor,misalignment,realign and balance
+electric motor,rotor windings fault,replace winding set
+electric motor,stator windings fault,replace winding set
+electric motor,unbalance,realign and balance
+fan,bearing damage,replace bearing
+fan,bearing wear,replace bearing
+fan,damaged bellows,inspect and repair
+fan,damaged impeller,replace impeller
+fan,damaged oil seals,replace mechanical seal
+fan,eccentric impeller,replace impeller
+fan,misalignment,realign and balance
+fan,mounting fault,realign and balance
+fan,rotor fouled,inspect and repair
+fan,unbalance,realign and balance
+pump,bearing damage,replace bearing
+pump,bearing wear,replace bearing
+pump,damaged impeller,replace impeller
+pump,damaged seals,replace mechanical seal
+pump,eccentric impeller,replace impeller
+pump,misalignment,realign and balance
+pump,mounting fault,realign and balance
+pump,unbalance,realign and balance
+chiller,low condenser water flow,replace condenser water pump
+chiller,fouled condenser tubes,clean condenser tubes
+chiller,cooling tower fault,repair cooling tower fan
+chiller,refrigerant leak,repair leak and recharge

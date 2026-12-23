@@ -1,0 +1,232 @@
+id,reported_on,equipment_id,failure_mode,action,part_no,outcome
+WO0001,2025-01-03,PU4,eccentric impeller,replace impeller,IMP-03,recurred
+WO0002,2025-01-04,CH2,fouled condenser tubes,clean condenser tubes,,resolved
+WO0003,2025-01-11,MO3,insulation deterioration,inspect and repair,,resolved
+WO0004,2025-01-13,CH4,refrigerant leak,repair leak and recharge,,resolved
+WO0005,2025-01-15,PU1,damaged impeller,replace impeller,IMP-03,resolved
+WO0006,2025-01-18,PU6,damaged seals,replace mechanical seal,SEAL-A,resolved
+WO0007,2025-01-20,MO1,bearing damage,replace bearing,BRG-6310,resolved
+WO0008,2025-01-21,FA3,damaged impeller,replace impeller,IMP-03,resolved
+WO0009,2025-01-22,PU2,damaged seals,replace mechanical seal,SEAL-B,resolved
+WO0010,2025-01-25,CH8,refrigerant leak,repair leak and recharge,,resolved
+WO0011,2025-01-26,CH5,refrigerant leak,repair leak and recharge,,resolved
+WO0012,2025-01-26,PU5,misalignment,realign and balance,,resolved
+WO0013,2025-01-27,MO4,rotor windings fault,replace winding set,WND-11,recurred
+WO0014,2025-01-30,PU2,misalignment,realign and balance,,resolved
+WO0015,2025-02-01,FA1,damaged impeller,replace impeller,IMP-03,recurred
+WO0016,2025-02-07,MO1,misalignment,realign and balance,,resolved
+WO0017,2025-02-09,PU4,damaged seals,replace mechanical seal,SEAL-B,recurred
+WO0018,2025-02-10,FA2,damaged impeller,replace impeller,IMP-03,recurred
+WO0019,2025-02-16,CH9,cooling tower fault,repair cooling tower fan,,recurred
+WO0020,2025-03-01,CH7,low condenser water flow,replace condenser water pump,CWP-30,resolved
+WO0021,2025-03-05,PU5,mounting fault,realign and balance,,resolved
+WO0022,2025-03-07,MO5,stator windings fault,replace winding set,WND-11,resolved
+WO0023,2025-03-11,CH8,cooling tower fault,repair cooling tower fan,,recurred
+WO0024,2025-03-12,FA3,rotor fouled,inspect and repair,,recurred
+WO0025,2025-03-13,FA4,misalignment,realign and balance,,resolved
+WO0026,2025-03-16,MO5,insulation deterioration,inspect and repair,,resolved
+WO0027,2025-03-18,MO3,rotor windings fault,replace winding set,WND-11,resolved
+WO0028,2025-03-19,CH8,low condenser water flow,replace condenser water pump,CWP-30,resolved
+WO0029,2025-03-22,MO4,stator windings fault,replace winding set,WND-11,resolved
+WO0030,2025-03-25,CO2,compressor stall,inspect and repair,,resolved
+WO0031,2025-03-28,CO2,valve fault,inspect and repair,,resolved
+WO0032,2025-03-30,FA3,mounting fault,realign and balance,,resolved
+WO0033,2025-04-01,PU6,misalignment,realign and balance,,resolved
+WO0034,2025-04-10,CH4,cooling tower fault,repair cooling tower fan,,resolved
+WO0035,2025-04-13,FA4,mounting fault,realign and balance,,recurred
+WO0036,2025-04-19,MO2,loss of input power phase,inspect and repair,,recurred
+WO0037,2025-04-20,FA1,damaged impeller,replace impeller,IMP-03,resolved
+WO0038,2025-04-28,CO2,mounting fault,realign and balance,,resolved
+WO0039,2025-04-28,PU5,damaged impeller,replace impeller,IMP-03,resolved
+WO0040,2025-04-29,CH1,cooling tower fault,repair cooling tower fan,,recurred
+WO0041,2025-04-29,CH9,fouled condenser tubes,clean condenser tubes,,recurred
+WO0042,2025-05-01,PU6,damaged impeller,replace impeller,IMP-03,resolved
+WO0043,2025-05-03,PU4,damaged seals,replace mechanical seal,SEAL-B,recurred
+WO0044,2025-05-04,PU6,bearing wear,replace bearing,BRG-6205,resolved
+WO0045,2025-05-08,CO2,damaged impeller,replace impeller,IMP-03,resolved
+WO0046,2025-05-09,FA1,mounting fault,realign and balance,,resolved
+WO0047,2025-05-10,CO3,misalignment,realign and balance,,resolved
+WO0048,2025-05-11,PU5,misalignment,realign and balance,,resolved
+WO0049,2025-05-17,PU6,misalignment,realign and balance,,resolved
+WO0050,2025-05-26,CH9,fouled condenser tubes,clean condenser tubes,,resolved
+WO0051,2025-06-01,CH8,low condenser water flow,replace condenser water pump,CWP-30,resolved
+WO0052,2025-06-02,CH5,cooling tower fault,repair cooling tower fan,,resolved
+WO0053,2025-06-02,FA4,mounting fault,realign and balance,,resolved
+WO0054,2025-06-08,MO5,insulation deterioration,inspect and repair,,recurred
+WO0055,2025-06-13,CH9,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0056,2025-06-14,FA4,mounting fault,realign and balance,,resolved
+WO0057,2025-06-16,FA4,damaged bellows,inspect and repair,,recurred
+WO0058,2025-06-17,FA1,bearing wear,replace bearing,BRG-6205,recurred
+WO0059,2025-06-19,CO4,compressor stall,inspect and repair,,resolved
+WO0060,2025-06-19,MO3,rotor windings fault,replace winding set,WND-11,resolved
+WO0061,2025-06-28,CO2,damaged impeller,replace impeller,IMP-03,resolved
+WO0062,2025-06-29,CH2,refrigerant leak,repair leak and recharge,,resolved
+WO0063,2025-07-05,CH9,refrigerant leak,repair leak and recharge,,recurred
+WO0064,2025-07-16,CH8,refrigerant leak,repair leak and recharge,,resolved
+WO0065,2025-07-17,CO4,mounting fault,realign and balance,,resolved
+WO0066,2025-07-18,FA3,eccentric impeller,replace impeller,IMP-03,resolved
+WO0067,2025-07-23,PU4,damaged seals,replace mechanical seal,SEAL-B,resolved
+WO0068,2025-07-29,CH9,cooling tower fault,repair cooling tower fan,,resolved
+WO0069,2025-08-01,FA1,damaged oil seals,replace mechanical seal,SEAL-B,resolved
+WO0070,2025-08-04,PU1,misalignment,realign and balance,,resolved
+WO0071,2025-08-06,MO1,loss of input power phase,inspect and repair,,resolved
+WO0072,2025-08-07,MO1,bearing damage,replace bearing,BRG-6310,recurred
+WO0073,2025-08-13,MO1,stator windings fault,replace winding set,WND-11,resolved
+WO0074,2025-08-14,MO4,bearing damage,replace bearing,BRG-6205,resolved
+WO0075,2025-08-18,PU3,bearing damage,replace bearing,BRG-6310,resolved
+WO0076,2025-08-19,CH3,low condenser water flow,replace condenser water pump,CWP-20,recurred
+WO0077,2025-08-23,CH3,low condenser water flow,replace condenser water pump,CWP-20,recurred
+WO0078,2025-08-26,CH2,cooling tower fault,repair cooling tower fan,,resolved
+WO0079,2025-08-31,CH3,refrigerant leak,repair leak and recharge,,resolved
+WO0080,2025-09-04,MO3,stator windings fault,replace winding set,WND-11,resolved
+WO0081,2025-09-05,CH3,refrigerant leak,repair leak and recharge,,resolved
+WO0082,2025-09-12,CH3,refrigerant leak,repair leak and recharge,,resolved
+WO0083,2025-09-13,CO2,damaged seals,replace mechanical seal,SEAL-A,resolved
+WO0084,2025-09-13,MO3,brush(es) fault,inspect and repair,,recurred
+WO0085,2025-09-15,MO2,bearing damage,replace bearing,BRG-6310,recurred
+WO0086,2025-09-24,CH2,fouled condenser tubes,clean condenser tubes,,resolved
+WO0087,2025-09-26,CO1,misalignment,realign and balance,,resolved
+WO0088,2025-09-27,CH1,fouled condenser tubes,clean condenser tubes,,recurred
+WO0089,2025-09-29,CH8,cooling tower fault,repair cooling tower fan,,resolved
+WO0090,2025-09-29,MO4,rotor windings fault,replace winding set,WND-11,resolved
+WO0091,2025-10-01,FA1,eccentric impeller,replace impeller,IMP-03,resolved
+WO0092,2025-10-13,PU2,eccentric impeller,replace impeller,IMP-03,recurred
+WO0093,2025-10-14,PU2,eccentric impeller,replace impeller,IMP-03,recurred
+WO0094,2025-10-16,CH9,cooling tower fault,repair cooling tower fan,,resolved
+WO0095,2025-10-19,PU3,eccentric impeller,replace impeller,IMP-03,resolved
+WO0096,2025-10-20,CH3,cooling tower fault,repair cooling tower fan,,resolved
+WO0097,2025-10-26,MO1,loss of input power phase,inspect and repair,,resolved
+WO0098,2025-10-28,CH4,refrigerant leak,repair leak and recharge,,resolved
+WO0099,2025-11-02,PU1,unbalance,realign and balance,,resolved
+WO0100,2025-11-02,PU3,mounting fault,realign and balance,,resolved
+WO0101,2025-11-10,CH9,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0102,2025-11-11,FA2,unbalance,realign and balance,,resolved
+WO0103,2025-11-11,PU3,damaged seals,replace mechanical seal,SEAL-A,resolved
+WO0104,2025-11-13,MO2,misalignment,realign and balance,,resolved
+WO0105,2025-11-14,CO2,cooling system fault,inspect and repair,,resolved
+WO0106,2025-11-16,CO3,valve fault,inspect and repair,,resolved
+WO0107,2025-11-18,CO4,unbalance,realign and balance,,resolved
+WO0108,2025-11-18,PU3,bearing wear,replace bearing,BRG-6310,resolved
+WO0109,2025-11-20,PU6,bearing wear,replace bearing,BRG-6205,recurred
+WO0110,2025-11-22,CH2,refrigerant leak,repair leak and recharge,,resolved
+WO0111,2025-11-26,PU6,damaged seals,replace mechanical seal,SEAL-A,recurred
+WO0112,2025-11-27,PU5,bearing damage,replace bearing,BRG-6205,resolved
+WO0113,2025-11-28,MO5,brush(es) fault,inspect and repair,,resolved
+WO0114,2025-12-01,PU6,mounting fault,realign and balance,,resolved
+WO0115,2025-12-07,PU3,mounting fault,realign and balance,,resolved
+WO0116,2025-12-24,CH5,fouled condenser tubes,clean condenser tubes,,recurred
+WO0117,2026-01-14,FA3,damaged bellows,inspect and repair,,resolved
+WO0118,2026-01-18,CH5,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0119,2026-01-18,CO1,mounting fault,realign and balance,,resolved
+WO0120,2026-01-28,CH8,fouled condenser tubes,clean condenser tubes,,resolved
+WO0121,2026-01-28,MO4,rotor windings fault,replace winding set,WND-11,resolved
+WO0122,2026-02-03,CH1,refrigerant leak,repair leak and recharge,,resolved
+WO0123,2026-02-17,CH2,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0124,2026-02-17,CO3,mounting fault,realign and balance,,recurred
+WO0125,2026-02-18,CH4,low condenser water flow,replace condenser water pump,CWP-20,recurred
+WO0126,2026-02-23,PU3,bearing wear,replace bearing,BRG-6310,resolved
+WO0127,2026-02-25,PU5,bearing damage,replace bearing,BRG-6205,resolved
+WO0128,2026-02-26,FA2,damaged impeller,replace impeller,IMP-03,resolved
+WO0129,2026-03-01,CH3,refrigerant leak,repair leak and recharge,,resolved
+WO0130,2026-03-04,CH6,refrigerant leak,repair leak and recharge,,resolved
+WO0131,2026-03-07,CH7,refrigerant leak,repair leak and recharge,,resolved
+WO0132,2026-03-08,CH9,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0133,2026-03-09,CH5,refrigerant leak,repair leak and recharge,,resolved
+WO0134,2026-03-14,MO3,brush(es) fault,inspect and repair,,resolved
+WO0135,2026-03-15,CO1,misalignment,realign and balance,,resolved
+WO0136,2026-03-15,MO3,brush(es) fault,inspect and repair,,resolved
+WO0137,2026-03-23,CO3,mounting fault,realign and balance,,resolved
+WO0138,2026-03-26,PU1,eccentric impeller,replace impeller,IMP-03,resolved
+WO0139,2026-03-28,MO1,bearing damage,replace bearing,BRG-6310,resolved
+WO0140,2026-03-29,CO1,cooling system fault,inspect and repair,,resolved
+WO0141,2026-03-29,PU6,damaged seals,replace mechanical seal,SEAL-A,resolved
+WO0142,2026-03-30,FA1,rotor fouled,inspect and repair,,resolved
+WO0143,2026-04-10,CO3,cooling system fault,inspect and repair,,resolved
+WO0144,2026-04-11,FA2,rotor fouled,inspect and repair,,resolved
+WO0145,2026-04-15,CH1,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0146,2026-04-16,CO1,eccentric impeller,replace impeller,IMP-03,resolved
+WO0147,2026-04-17,CH7,fouled condenser tubes,clean condenser tubes,,resolved
+WO0148,2026-04-21,CH8,refrigerant leak,repair leak and recharge,,resolved
+WO0149,2026-04-30,CH5,fouled condenser tubes,clean condenser tubes,,resolved
+WO0150,2026-04-30,CH8,fouled condenser tubes,clean condenser tubes,,resolved
+WO0151,2026-04-30,MO2,eccentric rotor fault,inspect and repair,,resolved
+WO0152,2026-05-02,CO4,cooling system fault,inspect and repair,,resolved
+WO0153,2026-05-05,CH9,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0154,2026-05-10,PU5,damaged seals,replace mechanical seal,SEAL-A,recurred
+WO0155,2026-05-11,CO4,unbalance,realign and balance,,resolved
+WO0156,2026-05-14,CO2,damaged impeller,replace impeller,IMP-03,resolved
+WO0157,2026-05-16,MO2,bearing damage,replace bearing,BRG-6310,resolved
+WO0158,2026-05-17,FA3,eccentric impeller,replace impeller,IMP-03,resolved
+WO0159,2026-05-19,CO1,misalignment,realign and balance,,recurred
+WO0160,2026-05-19,PU4,bearing damage,replace bearing,BRG-6310,resolved
+WO0161,2026-05-21,MO3,bearing damage,replace bearing,BRG-6310,resolved
+WO0162,2026-05-30,MO1,unbalance,realign and balance,,recurred
+WO0163,2026-06-04,PU2,bearing damage,replace bearing,BRG-6310,resolved
+WO0164,2026-06-05,CH2,fouled condenser tubes,clean condenser tubes,,resolved
+WO0165,2026-06-05,MO5,eccentric rotor fault,inspect and repair,,resolved
+WO0166,2026-06-11,CH3,refrigerant leak,repair leak and recharge,,resolved
+WO0167,2026-06-15,CH7,refrigerant leak,repair leak and recharge,,resolved
+WO0168,2026-06-19,CO4,damaged impeller,replace impeller,IMP-03,recurred
+WO0169,2026-06-20,FA1,mounting fault,realign and balance,,resolved
+WO0170,2026-06-22,FA1,bearing wear,replace bearing,BRG-6205,resolved
+WO0171,2026-07-01,MO5,rotor windings fault,replace winding set,WND-11,resolved
+WO0172,2026-07-05,CH3,cooling tower fault,repair cooling tower fan,,resolved
+WO0173,2026-07-06,MO5,stator windings fault,replace winding set,WND-11,resolved
+WO0174,2026-07-07,CH7,fouled condenser tubes,clean condenser tubes,,resolved
+WO0175,2026-07-07,CH7,refrigerant leak,repair leak and recharge,,resolved
+WO0176,2026-07-08,PU2,damaged impeller,replace impeller,IMP-03,resolved
+WO0177,2026-07-10,CO2,bearing damage,replace bearing,BRG-6310,resolved
+WO0178,2026-07-14,MO3,insulation deterioration,inspect and repair,,resolved
+WO0179,2026-07-16,PU4,eccentric impeller,replace impeller,IMP-03,resolved
+WO0180,2026-07-16,PU5,damaged impeller,replace impeller,IMP-03,resolved
+WO0181,2026-07-17,CH9,cooling tower fault,repair cooling tower fan,,resolved
+WO0182,2026-07-18,CO4,misalignment,realign and balance,,resolved
+WO0183,2026-07-19,PU1,mounting fault,realign and balance,,resolved
+WO0184,2026-07-19,PU6,damaged seals,replace mechanical seal,SEAL-A,resolved
+WO0185,2026-07-21,MO1,rotor windings fault,replace winding set,WND-11,resolved
+WO0186,2026-07-28,FA1,misalignment,realign and balance,,recurred
+WO0187,2026-08-01,MO4,brush(es) fault,inspect and repair,,resolved
+WO0188,2026-08-03,FA2,eccentric impeller,replace impeller,IMP-03,resolved
+WO0189,2026-08-13,FA4,bearing damage,replace bearing,BRG-6205,resolved
+WO0190,2026-08-14,PU4,bearing damage,replace bearing,BRG-6310,resolved
+WO0191,2026-08-22,PU4,bearing damage,replace bearing,BRG-6310,recurred
+WO0192,2026-08-26,PU1,eccentric impeller,replace impeller,IMP-03,recurred
+WO0193,2026-08-30,PU5,damaged seals,replace mechanical seal,SEAL-A,resolved
+WO0194,2026-09-01,MO4,brush(es) fault,inspect and repair,,resolved
+WO0195,2026-09-02,CH3,fouled condenser tubes,clean condenser tubes,,resolved
+WO0196,2026-09-03,MO5,insulation deterioration,inspect and repair,,resolved
+WO0197,2026-09-14,CH9,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0198,2026-09-14,MO5,brush(es) fault,inspect and repair,,recurred
+WO0199,2026-09-16,CO1,compressor stall,inspect and repair,,resolved
+WO0200,2026-09-27,CO1,cooling system fault,inspect and repair,,resolved
+WO0201,2026-09-28,MO4,brush(es) fault,inspect and repair,,resolved
+WO0202,2026-10-03,CH9,fouled condenser tubes,clean condenser tubes,,resolved
+WO0203,2026-10-04,MO1,stator windings fault,replace winding set,WND-11,resolved
+WO0204,2026-10-12,CH3,cooling tower fault,repair cooling tower fan,,resolved
+WO0205,2026-10-15,FA3,rotor fouled,inspect and repair,,resolved
+WO0206,2026-10-17,FA3,damaged impeller,replace impeller,IMP-03,resolved
+WO0207,2026-10-19,PU3,misalignment,realign and balance,,resolved
+WO0208,2026-10-26,MO2,rotor windings fault,replace winding set,WND-11,resolved
+WO0209,2026-10-30,CH2,low condenser water flow,replace condenser water pump,CWP-20,recurred
+WO0210,2026-11-01,CO2,bearing wear,replace bearing,BRG-6310,recurred
+WO0211,2026-11-01,MO5,unbalance,realign and balance,,resolved
+WO0212,2026-11-05,PU5,misalignment,realign and balance,,resolved
+WO0213,2026-11-10,PU1,bearing damage,replace bearing,BRG-6205,recurred
+WO0214,2026-11-11,PU1,damaged impeller,replace impeller,IMP-03,resolved
+WO0215,2026-11-11,PU4,damaged impeller,replace impeller,IMP-03,resolved
+WO0216,2026-11-12,CH3,cooling tower fault,repair cooling tower fan,,recurred
+WO0217,2026-11-18,CO2,eccentric impeller,replace impeller,IMP-03,resolved
+WO0218,2026-11-20,FA1,unbalance,realign and balance,,resolved
+WO0219,2026-11-29,CH6,fouled condenser tubes,clean condenser tubes,,recurred
+WO0220,2026-12-05,CH7,cooling tower fault,repair cooling tower fan,,resolved
+WO0221,2026-12-06,CH6,fouled condenser tubes,clean condenser tubes,,recurred
+WO0222,2026-12-07,PU6,eccentric impeller,replace impeller,IMP-03,resolved
+WO0223,2026-12-08,FA1,damaged impeller,replace impeller,IMP-03,resolved
+WO0224,2026-12-09,CH3,low condenser water flow,replace condenser water pump,CWP-20,recurred
+WO0225,2026-12-10,PU4,misalignment,realign and balance,,resolved
+WO0226,2026-12-14,FA2,bearing damage,replace bearing,BRG-6205,resolved
+WO0227,2026-12-15,CH4,low condenser water flow,replace condenser water pump,CWP-20,resolved
+WO0228,2026-12-15,CO3,eccentric impeller,replace impeller,IMP-03,resolved
+WO0229,2026-12-15,PU4,damaged impeller,replace impeller,IMP-03,resolved
+WO0230,2026-12-17,PU6,bearing damage,replace bearing,BRG-6205,resolved
+WO0231,2026-12-18,PU6,misalignment,realign and balance,,resolved

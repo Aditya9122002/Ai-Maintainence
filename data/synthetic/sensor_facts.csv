@@ -1,0 +1,167 @@
+equipment_type,failure_mode,sensor,source
+compressor,bearing damage,coast down time,IBM FailureSensorIQ
+compressor,bearing damage,length measurement,IBM FailureSensorIQ
+compressor,bearing damage,oil debris,IBM FailureSensorIQ
+compressor,bearing damage,oil leakage,IBM FailureSensorIQ
+compressor,bearing damage,power,IBM FailureSensorIQ
+compressor,bearing damage,speed,IBM FailureSensorIQ
+compressor,bearing damage,temperature,IBM FailureSensorIQ
+compressor,bearing damage,vibration,IBM FailureSensorIQ
+compressor,bearing wear,coast down time,IBM FailureSensorIQ
+compressor,bearing wear,length measurement,IBM FailureSensorIQ
+compressor,bearing wear,oil debris,IBM FailureSensorIQ
+compressor,bearing wear,temperature,IBM FailureSensorIQ
+compressor,bearing wear,vibration,IBM FailureSensorIQ
+compressor,compressor stall,length measurement,IBM FailureSensorIQ
+compressor,compressor stall,speed,IBM FailureSensorIQ
+compressor,compressor stall,vibration,IBM FailureSensorIQ
+compressor,cooling system fault,fluid leakage,IBM FailureSensorIQ
+compressor,cooling system fault,oil debris,IBM FailureSensorIQ
+compressor,cooling system fault,pressure or vacuum,IBM FailureSensorIQ
+compressor,cooling system fault,temperature,IBM FailureSensorIQ
+compressor,damaged impeller,coast down time,IBM FailureSensorIQ
+compressor,damaged impeller,length measurement,IBM FailureSensorIQ
+compressor,damaged impeller,oil debris,IBM FailureSensorIQ
+compressor,damaged impeller,power,IBM FailureSensorIQ
+compressor,damaged impeller,pressure or vacuum,IBM FailureSensorIQ
+compressor,damaged impeller,speed,IBM FailureSensorIQ
+compressor,damaged impeller,temperature,IBM FailureSensorIQ
+compressor,damaged impeller,vibration,IBM FailureSensorIQ
+compressor,damaged seals,fluid leakage,IBM FailureSensorIQ
+compressor,damaged seals,length measurement,IBM FailureSensorIQ
+compressor,damaged seals,oil debris,IBM FailureSensorIQ
+compressor,damaged seals,pressure or vacuum,IBM FailureSensorIQ
+compressor,damaged seals,speed,IBM FailureSensorIQ
+compressor,eccentric impeller,coast down time,IBM FailureSensorIQ
+compressor,eccentric impeller,power,IBM FailureSensorIQ
+compressor,eccentric impeller,pressure or vacuum,IBM FailureSensorIQ
+compressor,eccentric impeller,speed,IBM FailureSensorIQ
+compressor,eccentric impeller,temperature,IBM FailureSensorIQ
+compressor,eccentric impeller,vibration,IBM FailureSensorIQ
+compressor,misalignment,length measurement,IBM FailureSensorIQ
+compressor,misalignment,vibration,IBM FailureSensorIQ
+compressor,mounting fault,vibration,IBM FailureSensorIQ
+compressor,unbalance,vibration,IBM FailureSensorIQ
+compressor,valve fault,fluid leakage,IBM FailureSensorIQ
+compressor,valve fault,pressure or vacuum,IBM FailureSensorIQ
+compressor,valve fault,temperature,IBM FailureSensorIQ
+compressor,valve fault,vibration,IBM FailureSensorIQ
+electric motor,bearing damage,coast down time,IBM FailureSensorIQ
+electric motor,bearing damage,current,IBM FailureSensorIQ
+electric motor,bearing damage,oil debris,IBM FailureSensorIQ
+electric motor,bearing damage,temperature,IBM FailureSensorIQ
+electric motor,bearing damage,torque,IBM FailureSensorIQ
+electric motor,bearing damage,vibration,IBM FailureSensorIQ
+electric motor,brush(es) fault,current,IBM FailureSensorIQ
+electric motor,brush(es) fault,power,IBM FailureSensorIQ
+electric motor,brush(es) fault,temperature,IBM FailureSensorIQ
+electric motor,brush(es) fault,torque,IBM FailureSensorIQ
+electric motor,brush(es) fault,voltage,IBM FailureSensorIQ
+electric motor,eccentric rotor fault,axial flux,IBM FailureSensorIQ
+electric motor,eccentric rotor fault,current,IBM FailureSensorIQ
+electric motor,eccentric rotor fault,vibration,IBM FailureSensorIQ
+electric motor,insulation deterioration,cooling gas,IBM FailureSensorIQ
+electric motor,insulation deterioration,current,IBM FailureSensorIQ
+electric motor,insulation deterioration,partial discharge,IBM FailureSensorIQ
+electric motor,insulation deterioration,resistance,IBM FailureSensorIQ
+electric motor,insulation deterioration,voltage,IBM FailureSensorIQ
+electric motor,loss of input power phase,axial flux,IBM FailureSensorIQ
+electric motor,loss of input power phase,current,IBM FailureSensorIQ
+electric motor,loss of input power phase,vibration,IBM FailureSensorIQ
+electric motor,loss of input power phase,voltage,IBM FailureSensorIQ
+electric motor,misalignment,vibration,IBM FailureSensorIQ
+electric motor,rotor windings fault,axial flux,IBM FailureSensorIQ
+electric motor,rotor windings fault,cooling gas,IBM FailureSensorIQ
+electric motor,rotor windings fault,current,IBM FailureSensorIQ
+electric motor,rotor windings fault,power,IBM FailureSensorIQ
+electric motor,rotor windings fault,speed,IBM FailureSensorIQ
+electric motor,rotor windings fault,temperature,IBM FailureSensorIQ
+electric motor,rotor windings fault,torque,IBM FailureSensorIQ
+electric motor,rotor windings fault,vibration,IBM FailureSensorIQ
+electric motor,stator windings fault,axial flux,IBM FailureSensorIQ
+electric motor,stator windings fault,cooling gas,IBM FailureSensorIQ
+electric motor,stator windings fault,current,IBM FailureSensorIQ
+electric motor,stator windings fault,temperature,IBM FailureSensorIQ
+electric motor,stator windings fault,vibration,IBM FailureSensorIQ
+electric motor,unbalance,vibration,IBM FailureSensorIQ
+fan,bearing damage,coast down time,IBM FailureSensorIQ
+fan,bearing damage,length measurement,IBM FailureSensorIQ
+fan,bearing damage,oil debris,IBM FailureSensorIQ
+fan,bearing damage,oil leakage,IBM FailureSensorIQ
+fan,bearing damage,power,IBM FailureSensorIQ
+fan,bearing damage,speed,IBM FailureSensorIQ
+fan,bearing damage,temperature,IBM FailureSensorIQ
+fan,bearing damage,vibration,IBM FailureSensorIQ
+fan,bearing wear,coast down time,IBM FailureSensorIQ
+fan,bearing wear,length measurement,IBM FailureSensorIQ
+fan,bearing wear,oil debris,IBM FailureSensorIQ
+fan,bearing wear,temperature,IBM FailureSensorIQ
+fan,bearing wear,vibration,IBM FailureSensorIQ
+fan,damaged bellows,air leakage,IBM FailureSensorIQ
+fan,damaged impeller,coast down time,IBM FailureSensorIQ
+fan,damaged impeller,length measurement,IBM FailureSensorIQ
+fan,damaged impeller,oil debris,IBM FailureSensorIQ
+fan,damaged impeller,power,IBM FailureSensorIQ
+fan,damaged impeller,pressure or vacuum,IBM FailureSensorIQ
+fan,damaged impeller,speed,IBM FailureSensorIQ
+fan,damaged impeller,temperature,IBM FailureSensorIQ
+fan,damaged impeller,vibration,IBM FailureSensorIQ
+fan,damaged oil seals,length measurement,IBM FailureSensorIQ
+fan,damaged oil seals,oil debris,IBM FailureSensorIQ
+fan,damaged oil seals,oil leakage,IBM FailureSensorIQ
+fan,damaged oil seals,pressure or vacuum,IBM FailureSensorIQ
+fan,damaged oil seals,speed,IBM FailureSensorIQ
+fan,eccentric impeller,coast down time,IBM FailureSensorIQ
+fan,eccentric impeller,power,IBM FailureSensorIQ
+fan,eccentric impeller,pressure or vacuum,IBM FailureSensorIQ
+fan,eccentric impeller,speed,IBM FailureSensorIQ
+fan,eccentric impeller,temperature,IBM FailureSensorIQ
+fan,eccentric impeller,vibration,IBM FailureSensorIQ
+fan,misalignment,length measurement,IBM FailureSensorIQ
+fan,misalignment,vibration,IBM FailureSensorIQ
+fan,mounting fault,vibration,IBM FailureSensorIQ
+fan,rotor fouled,vibration,IBM FailureSensorIQ
+fan,unbalance,vibration,IBM FailureSensorIQ
+pump,bearing damage,coast down time,IBM FailureSensorIQ
+pump,bearing damage,length measurement,IBM FailureSensorIQ
+pump,bearing damage,oil debris,IBM FailureSensorIQ
+pump,bearing damage,oil leakage,IBM FailureSensorIQ
+pump,bearing damage,power,IBM FailureSensorIQ
+pump,bearing damage,speed,IBM FailureSensorIQ
+pump,bearing damage,temperature,IBM FailureSensorIQ
+pump,bearing damage,vibration,IBM FailureSensorIQ
+pump,bearing wear,coast down time,IBM FailureSensorIQ
+pump,bearing wear,length measurement,IBM FailureSensorIQ
+pump,bearing wear,oil debris,IBM FailureSensorIQ
+pump,bearing wear,temperature,IBM FailureSensorIQ
+pump,bearing wear,vibration,IBM FailureSensorIQ
+pump,damaged impeller,coast down time,IBM FailureSensorIQ
+pump,damaged impeller,length measurement,IBM FailureSensorIQ
+pump,damaged impeller,oil debris,IBM FailureSensorIQ
+pump,damaged impeller,power,IBM FailureSensorIQ
+pump,damaged impeller,pressure or vacuum,IBM FailureSensorIQ
+pump,damaged impeller,speed,IBM FailureSensorIQ
+pump,damaged impeller,temperature,IBM FailureSensorIQ
+pump,damaged impeller,vibration,IBM FailureSensorIQ
+pump,damaged seals,fluid leakage,IBM FailureSensorIQ
+pump,damaged seals,length measurement,IBM FailureSensorIQ
+pump,damaged seals,pressure or vacuum,IBM FailureSensorIQ
+pump,damaged seals,speed,IBM FailureSensorIQ
+pump,damaged seals,vibration,IBM FailureSensorIQ
+pump,eccentric impeller,coast down time,IBM FailureSensorIQ
+pump,eccentric impeller,power,IBM FailureSensorIQ
+pump,eccentric impeller,pressure or vacuum,IBM FailureSensorIQ
+pump,eccentric impeller,speed,IBM FailureSensorIQ
+pump,eccentric impeller,temperature,IBM FailureSensorIQ
+pump,eccentric impeller,vibration,IBM FailureSensorIQ
+pump,misalignment,length measurement,IBM FailureSensorIQ
+pump,misalignment,vibration,IBM FailureSensorIQ
+pump,mounting fault,vibration,IBM FailureSensorIQ
+pump,unbalance,vibration,IBM FailureSensorIQ
+chiller,low condenser water flow,condenser water flow,synthetic
+chiller,low condenser water flow,condenser pressure,synthetic
+chiller,fouled condenser tubes,condenser pressure,synthetic
+chiller,fouled condenser tubes,condenser approach temperature,synthetic
+chiller,cooling tower fault,condenser pressure,synthetic
+chiller,cooling tower fault,tower supply temperature,synthetic
+chiller,refrigerant leak,evaporator pressure,synthetic

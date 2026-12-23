@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Downloaded datasets and manuals (check licences before sharing)
+data/raw/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local caches and databases
+.uv-cache/
+.pgdata/
+.neo4j/
+*.log
+
+# Raw results contain passages from the manuals. The scores are in docs/experiments.md
+results/

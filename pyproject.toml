@@ -1,0 +1,48 @@
+[project]
+name = "maintenance-agent"
+version = "0.1.0"
+description = "An assistant that helps diagnose industrial equipment faults, with evidence and human approval"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.4",
+    "httpx>=0.29.0",
+    "langgraph>=1.3.6",
+    "mcp>=2.4.1",
+    "neo4j>=6.4.1",
+    "numpy>=2.5.5",
+    "psycopg[binary]>=3.3.10",
+    "pydantic>=2.14.4",
+    "pypdf>=7.4.2",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.58.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/maintenance_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.uv]
+# Keep the package cache on this drive, because C: is nearly full.
+cache-dir = "./.uv-cache"
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/make_questions.py" = ["E501", "UP032"]  # long question texts read better on one line

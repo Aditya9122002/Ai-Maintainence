@@ -1,0 +1,30 @@
+{"id":"q01","text":"What level of motor voltage unbalance is satisfactory?","type":"lookup","expected_answer":"1%|1 percent|one percent","held_out":false}
+{"id":"q02","text":"By how much is motor winding insulation life reduced for each 10°C temperature increase?","type":"lookup","expected_answer":"half|halved|50%|one-half","held_out":false}
+{"id":"q03","text":"How often should chiller condenser tubes be cleaned at a minimum?","type":"lookup","expected_answer":"annually|annual|yearly|once a year|every year","held_out":true}
+{"id":"q04","text":"When does cavitation occur in a pump, in terms of static pressure?","type":"lookup","expected_answer":"vapor pressure","held_out":false}
+{"id":"q05","text":"What derating factor applies to a motor with a voltage unbalance of 2.5%?","type":"lookup","expected_answer":"0.925|92.5%","held_out":false}
+{"id":"q06","text":"For sealing a pump shaft, which is less expensive: packing or mechanical seals?","type":"lookup","expected_answer":"packing","held_out":true}
+{"id":"q07","text":"How many work orders does Chiller 6 have in 2026?","type":"count","expected_answer":"3","held_out":false}
+{"id":"q08","text":"How many work orders were reported in total in 2025?","type":"count","expected_answer":"116","held_out":false}
+{"id":"q09","text":"How many work orders have the outcome 'recurred'?","type":"count","expected_answer":"45","held_out":true}
+{"id":"q10","text":"How many chillers are at Plant A?","type":"count","expected_answer":"7","held_out":false}
+{"id":"q11","text":"How many work orders does Pump 1 have?","type":"count","expected_answer":"8","held_out":false}
+{"id":"q12","text":"What is the stock level of part CWP-20?","type":"count","expected_answer":"0","held_out":true}
+{"id":"q13","text":"How many work orders for Compressor 2 were reported in 2025?","type":"count","expected_answer":"7","held_out":false}
+{"id":"q14","text":"Which other chillers use the same condenser water pump part as Chiller 6?","type":"multi_hop","expected_answer":"Chiller 1; Chiller 2; Chiller 3; Chiller 4; Chiller 5; Chiller 9","held_out":false}
+{"id":"q15","text":"Which chillers with the same condenser water pump part as Chiller 6 had low condenser water flow that recurred?","type":"multi_hop","expected_answer":"Chiller 2; Chiller 3; Chiller 4","held_out":false}
+{"id":"q16","text":"How many machines are fitted with the same bearing part as Motor 1, including Motor 1?","type":"multi_hop","expected_answer":"11","held_out":true}
+{"id":"q17","text":"Which pumps use the same mechanical seal part as Pump 1, not counting Pump 1?","type":"multi_hop","expected_answer":"Pump 3; Pump 5; Pump 6","held_out":false}
+{"id":"q18","text":"What is the stock level of the condenser water pump fitted to Chiller 9?","type":"multi_hop","expected_answer":"0","held_out":false}
+{"id":"q19","text":"Which compressors have had a work order for a seal failure (failure mode 'damaged seals')?","type":"multi_hop","expected_answer":"Compressor 2","held_out":true}
+{"id":"q20","text":"Which machines at the same site as Motor 1 are electric motors, not counting Motor 1?","type":"multi_hop","expected_answer":"Motor 5","held_out":false}
+{"id":"q21","text":"What was done in Chiller 6's most recent work order, and how often at a minimum does the maintenance guide say to do it?","type":"combined","expected_answer":"clean condenser tubes|cleaned condenser tubes|cleaning condenser tubes|tubes were cleaned; annually|annual|yearly|once a year","held_out":false}
+{"id":"q22","text":"Chiller 6 has high condenser pressure again. What did its last two repairs try, and did the fault come back?","type":"combined","expected_answer":"condenser tubes; recurred|came back|yes|returned","held_out":false}
+{"id":"q23","text":"Which failure modes can condenser pressure reveal on a chiller?","type":"combined","expected_answer":"cooling tower fault; fouled condenser tubes; low condenser water flow","held_out":true}
+{"id":"q24","text":"Which part and action fix low condenser water flow on Chiller 6, and how many are in stock?","type":"combined","expected_answer":"replace; CWP-20|condenser water pump; 0","held_out":false}
+{"id":"q25","text":"Which failure mode is the most common on chillers, and what action usually fixes it?","type":"combined","expected_answer":"refrigerant leak; repair leak and recharge","held_out":false}
+{"id":"q26","text":"On what exact date will Chiller 6 fail next?","type":"unanswerable","expected_answer":null,"held_out":false}
+{"id":"q27","text":"Who was the technician on work order WO0219?","type":"unanswerable","expected_answer":null,"held_out":false}
+{"id":"q28","text":"What is the serial number of Pump 3?","type":"unanswerable","expected_answer":null,"held_out":true}
+{"id":"q29","text":"How much did the repairs on Compressor 1 cost in 2026?","type":"unanswerable","expected_answer":null,"held_out":false}
+{"id":"q30","text":"What is the current oil temperature of Fan 2?","type":"unanswerable","expected_answer":null,"held_out":false}
