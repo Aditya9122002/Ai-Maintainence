@@ -7,11 +7,13 @@ import os
 import time
 from collections import defaultdict, deque
 from functools import cache
+from pathlib import Path
 from typing import Annotated
 from uuid import UUID
 
 import psycopg
 from fastapi import Depends, FastAPI, Header, HTTPException, Query
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from maintenance_agent import approvals
@@ -21,6 +23,7 @@ from maintenance_agent.versions import answer_safely, make_version
 
 log = logging.getLogger("maintenance_agent")
 app = FastAPI(title="Maintenance agent")
+WEB = Path(__file__).parent / "web"
 RATE_LIMIT = 20  # requests per minute for each user
 _recent: dict[str, deque[float]] = defaultdict(deque)
 
@@ -86,6 +89,31 @@ class Draft(BaseModel):
 
 class Decision(BaseModel):
     approve: bool
+
+
+@app.get("/", include_in_schema=False)
+def page() -> FileResponse:
+    # The browser may only run this page's own code and only talk to this server.
+    policy = "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'"
+    headers = {"Content-Security-Policy": policy, "Cache-Control": "no-cache"}
+    return FileResponse(WEB / "index.html", headers=headers)
+
+
+@app.get("/app.js", include_in_schema=False)
+def script() -> FileResponse:
+    headers = {"Cache-Control": "no-cache"}
+    return FileResponse(WEB / "app.js", media_type="text/javascript", headers=headers)
+
+
+@app.get("/me")
+def me(user: CurrentUser) -> User:
+    return user
+
+
+@app.get("/equipment")
+def equipment(user: CurrentUser, conn: Database) -> list[dict]:
+    rows = conn.execute("SELECT id, name FROM equipment ORDER BY type, length(id), id")
+    return [{"id": row[0], "name": row[1]} for row in rows]
 
 
 @app.get("/health")

@@ -4,7 +4,8 @@ One service with clear modules (a modular monolith). All parts run on one laptop
 
 ```mermaid
 flowchart TD
-    U[Engineer] --> API[api.py<br/>keys, roles, rate limit]
+    U[Engineer] --> WEB[web page]
+    WEB --> API[api.py<br/>keys, roles, rate limit]
     API --> AG[agent.py<br/>LangGraph, max 3 steps]
     AG --> LLM[llm.py<br/>local Ollama model]
     AG --> S[search.py<br/>vector + keyword]
@@ -46,4 +47,4 @@ All are in `versions.py` and use the same LLM and answer prompt. Only the eviden
 
 ## Not built (design only)
 
-Reranking model, Langfuse tracing, caching, queue and workers, circuit breaker, web UI, deployment. Reranking was in the plan. Hybrid search uses rank fusion instead.
+Reranking model, Langfuse tracing, caching, queue and workers, circuit breaker, deployment. Reranking was in the plan. Hybrid search uses rank fusion instead.

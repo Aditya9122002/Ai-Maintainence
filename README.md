@@ -35,11 +35,11 @@ To use the manuals, download the three PDFs below into `data/raw/manuals` as `do
 
 | What | Command |
 |---|---|
-| Start the API (docs at `/docs`) | `uv run uvicorn maintenance_agent.api:app` |
+| Start the web page at http://localhost:8000 (API docs at `/docs`) | `uv run uvicorn maintenance_agent.api:app` |
 | Score a version (`v0 v1 a b c d`) | `uv run python scripts/evaluate.py b` |
 | Start an MCP server | `uv run python -m maintenance_agent.mcp_servers evidence` |
 
-The API needs `API_KEYS` in `.env`. See `.env.example`.
+The page and the API need `API_KEYS` in `.env`. See `.env.example`. Sign in with one of those keys.
 
 ## Data and credits
 

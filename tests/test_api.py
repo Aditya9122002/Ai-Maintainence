@@ -60,3 +60,14 @@ def test_draft_and_approval(client):
 def test_rate_limit(client):
     codes = [client.get("/drafts", headers=ENGINEER).status_code for _ in range(api.RATE_LIMIT + 1)]
     assert codes[-2:] == [200, 429]
+
+
+def test_the_page_loads_without_a_key_but_its_data_does_not(client):
+    assert "Maintenance" in client.get("/").text
+    assert client.get("/app.js").status_code == 200
+    assert client.get("/equipment", headers={"X-API-Key": "x"}).status_code == 401
+
+
+def test_me_and_equipment(client):
+    assert client.get("/me", headers=APPROVER).json() == {"name": "meera", "role": "approver"}
+    assert {"id": "CH6", "name": "Chiller 6"} in client.get("/equipment", headers=ENGINEER).json()

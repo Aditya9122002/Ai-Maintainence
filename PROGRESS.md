@@ -29,4 +29,4 @@ Aditya chose to build first and learn afterwards. Claude wrote the code, so noth
 
 - The agent never chooses the manual search tool
 - 50 questions, three runs per version, a clean held-out set
-- Not built: reranking model, Langfuse, caching, web UI, deployment
+- Not built: reranking model, Langfuse, caching, deployment
