@@ -46,3 +46,4 @@ cache-dir = "./.uv-cache"
 
 [tool.ruff.lint.per-file-ignores]
 "scripts/make_questions.py" = ["E501", "UP032"]  # long question texts read better on one line
+"video/voice.py" = ["E501"]  # the narration is written as whole sentences
