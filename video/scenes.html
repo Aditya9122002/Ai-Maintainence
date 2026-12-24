@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}body{width:1920px;height:1080px;overflow:hidden;font-family:"Segoe UI",sans-serif;background:#f4f7f5;color:#15201c}
+.scene{position:absolute;inset:0;display:none}.dark{background:#0e1614;color:#eef4f1}
+.scene>*,.a{position:absolute}h2{font-size:68px;line-height:1.12;font-weight:700;letter-spacing:-1px}
+.tag{font-size:24px;color:#6b7c75}.dark .tag{color:#8fa39b}
+.card{background:#fff;border:2px solid #cfdad5;border-radius:16px;padding:28px 34px}
+.dark .card{background:#1a2522;border-color:#35453f}
+.big{font-size:38px;font-weight:600}.mid{font-size:30px}.red{color:#ff8b7d}.node{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:36px;font-weight:600}
+.node small{font-size:26px;font-weight:400;color:#56645e;margin-top:6px}
+#cap{position:absolute;left:0;right:0;bottom:46px;text-align:center;font-size:42px;font-weight:600;z-index:9}#cap span{background:#0b1210;color:#fff;border-radius:10px;padding:10px 26px 14px;display:inline-block}
+.shot{border-radius:14px;border:2px solid #b9c8c1;display:block}
+svg{overflow:visible}.bar{height:56px;border-radius:0 8px 8px 0;background:#9fb8ae;left:470px}
+</style></head><body>
+<section class="scene dark" id="alarm">
+ <div class="a" style="left:120px;top:90px;font-size:120px;font-weight:700;letter-spacing:-3px">2:10 AM</div>
+ <svg class="a" style="left:120px;top:300px" width="760" height="500" viewBox="0 0 760 500">
+  <rect x="20" y="150" width="700" height="120" rx="60" fill="#24443b" stroke="#5cc9ad" stroke-width="5"/>
+  <rect x="20" y="300" width="700" height="120" rx="60" fill="#24443b" stroke="#5cc9ad" stroke-width="5"/>
+  <path d="M130 270V300M610 270V300" stroke="#5cc9ad" stroke-width="22"/><path d="M90 420V460M650 420V460" stroke="#5cc9ad" stroke-width="16"/>
+  <rect x="250" y="40" width="250" height="110" rx="14" fill="#1b332c" stroke="#5cc9ad" stroke-width="5"/>
+  <circle cx="370" cy="285" r="92" fill="#0e1614" stroke="#eef4f1" stroke-width="6"/>
+  <path d="M305 325A76 76 0 1 1 435 325" fill="none" stroke="#5cc9ad" stroke-width="12"/><path d="M432 241A76 76 0 0 1 435 325" fill="none" stroke="#ff6a58" stroke-width="12"/>
+  <line id="needle" x1="370" y1="285" x2="370" y2="222" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="370" cy="285" r="10" fill="#fff"/>
+  <circle id="lamp" cx="375" cy="95" r="26" fill="#ff6a58"/></svg>
+ <div class="a" data-in="1.4" style="left:1000px;top:230px;font-size:52px;font-weight:700;color:#ff8b7d">Chiller 6: high pressure</div>
+ <div class="a card" id="try1" style="left:1000px;top:350px;width:780px"><div class="big">Clean condenser tubes</div><div class="mid red" id="f1">Fault came back</div></div>
+ <div class="a card" id="try2" style="left:1000px;top:530px;width:780px"><div class="big">Clean condenser tubes, again</div><div class="mid red" id="f2">Fault came back</div></div>
+ <div class="a tag" style="right:60px;top:40px">Example scenario, synthetic data</div></section>
+
+<section class="scene" id="scattered"><h2 class="a" style="left:120px;top:90px">The evidence exists. It's scattered.</h2>
+ <div class="a card" id="d1" style="left:170px;top:310px;width:660px;height:480px"><div class="big">Equipment manual</div><div class="mid" style="color:#56645e;margin-top:8px">What can go wrong on any chiller</div>
+  <svg style="margin-top:34px" width="580" height="250"><g fill="#d5e0db"><rect width="580" height="18" rx="9"/><rect y="42" width="500" height="18" rx="9"/><rect y="126" width="560" height="18" rx="9"/><rect y="168" width="440" height="18" rx="9"/><rect y="210" width="520" height="18" rx="9"/></g><rect y="80" width="540" height="26" rx="8" fill="#f2c56b"/></svg></div>
+ <div class="a card" id="d2" style="left:1040px;top:290px;width:710px;height:480px"><div class="big">Repair records</div><div class="mid" style="color:#56645e;margin-top:8px">What happened on this chiller</div>
+  <div class="mid" style="margin-top:36px;line-height:2.1"><div style="border-bottom:2px solid #dbe4e0">4 Mar &nbsp; Refrigerant leak &nbsp; <b>fixed</b></div><div style="border-bottom:2px solid #dbe4e0">29 Nov &nbsp; Fouled tubes &nbsp; <b style="color:#b32d1f">came back</b></div><div>6 Dec &nbsp; Fouled tubes &nbsp; <b style="color:#b32d1f">came back</b></div></div></div></section>
+
+<section class="scene" id="agent"><h2 class="a" data-in="0" style="left:120px;top:80px">Maintenance agent</h2>
+ <svg class="a" style="left:0;top:0" width="1920" height="1080"><g fill="none" stroke="#0b6350" stroke-width="6" stroke-linecap="round"><path class="w" id="w0" d="M960 300V370"/><path class="w" id="w1" d="M960 520C960 600 380 570 380 650"/><path class="w" id="w2" d="M960 520V650"/><path class="w" id="w3" d="M960 520C960 600 1540 570 1540 650"/></g></svg>
+ <div class="a card node" id="q" style="left:560px;top:200px;width:800px;height:100px">How many work orders does Pump 1 have?</div>
+ <div class="a node" id="ag" style="left:730px;top:374px;width:460px;height:146px;background:#0b6350;color:#fff;border-radius:16px;font-size:44px">AI agent<small style="color:#d3ece4">decides where to look</small></div>
+ <div class="a card node" id="n1" style="left:140px;top:654px;width:480px;height:190px">Manuals<small>3 public guides, 579 pages</small></div>
+ <div class="a card node" id="n2" style="left:720px;top:654px;width:480px;height:190px">Repair database<small>PostgreSQL</small></div>
+ <div class="a card node" id="n3" style="left:1300px;top:654px;width:480px;height:190px">Knowledge graph<small>Neo4j</small></div></section>
+
+<section class="scene" id="answer"><div class="a shot" style="left:120px;top:70px;width:1220px;height:820px;overflow:hidden;background:#fff"><img id="zoom" src="build/answer.png" style="width:1960px;display:block"></div>
+ <div class="a" id="ax" style="left:1410px;top:220px;width:430px"><div style="font-size:52px;font-weight:700;line-height:1.15">Answers with a source</div></div>
+ <div class="a" id="ay" style="left:1410px;top:480px;width:430px"><div style="font-size:52px;font-weight:700;line-height:1.15;color:#0b6350">No evidence? Designed to say so</div></div>
+ <div class="a tag" style="left:1410px;top:760px;width:430px">Real app screen. The 67-second wait is cut.</div></section>
+
+<section class="scene" id="approve"><h2 class="a" style="left:120px;top:90px">A human must approve</h2>
+ <div class="a" id="p1" style="left:120px;top:250px;width:810px"><div class="big" style="margin-bottom:18px">Engineer</div><img class="shot" src="build/refused.png" style="width:810px"></div>
+ <div class="a" id="p2" style="left:990px;top:250px;width:810px"><div class="big" style="margin-bottom:18px">Approver</div><div class="shot" style="width:810px;height:274px;overflow:hidden"><img src="build/approved.png" style="width:810px;margin:-2px"></div></div>
+ <div class="a" id="p3" style="left:990px;top:690px;font-size:44px;font-weight:700;color:#0b6350">The rule is in code, not in a prompt</div></section>
+
+<section class="scene" id="results"><h2 class="a" style="left:120px;top:70px">Six versions, the same 30 questions</h2><div class="a" id="bars" style="left:120px;top:210px;width:1680px;height:600px"></div>
+ <div class="a card" id="r1" style="left:1290px;top:270px;width:510px"><div class="mid" style="color:#56645e">Document search on manuals</div><div style="font-size:60px;font-weight:700">5 of 6</div></div>
+ <div class="a card" id="r2" style="left:1290px;top:500px;width:510px"><div class="mid" style="color:#56645e">SQL on counting</div><div style="font-size:60px;font-weight:700">5 of 7</div></div>
+ <div class="a tag" style="left:120px;top:830px">Correct answers out of 30. One run, Llama 3.2 3B on a laptop.</div></section>
+
+<section class="scene dark" id="next"><div class="a tag" style="left:120px;top:120px;font-size:34px">Next fix</div><h2 class="a" style="left:120px;top:170px;font-size:84px">Get the agent to use the manuals</h2>
+ <svg class="a" style="left:120px;top:380px" width="900" height="130"><rect x="2" y="2" width="280" height="110" rx="16" fill="#0b6350"/><text x="142" y="70" fill="#fff" font-size="38" font-weight="600" text-anchor="middle">AI agent</text><path id="fix" d="M290 57H560" stroke="#5cc9ad" stroke-width="7" stroke-dasharray="16 14"/><rect x="570" y="2" width="280" height="110" rx="16" fill="none" stroke="#5cc9ad" stroke-width="4"/><text x="710" y="70" fill="#eef4f1" font-size="38" font-weight="600" text-anchor="middle">Manuals</text></svg>
+ <div class="a" id="gh" style="left:120px;top:620px"><div style="font-size:34px;color:#8fa39b">Code on GitHub</div><div style="font-size:56px;font-weight:700;margin-top:6px">github.com/Aditya9122002/Ai-Maintainence</div></div></section>
+<div id="cap"></div>
+<script>
+const LEAD=.35,GAP=.95,$=i=>document.getElementById(i),ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3);
+let S=[],total=0;
+const V=[["No evidence",5],["Vector search",10],["Document search",11],["SQL",10],["Knowledge graph",6],["AI agent",10]];
+$("bars").innerHTML=V.map(([n,v],i)=>`<div class="a" style="top:${i*98}px;left:0;width:440px;font-size:36px;font-weight:600;line-height:56px;text-align:right">${n}</div><div class="a bar" data-v="${v}" style="top:${i*98}px"></div><div class="a num" style="top:${i*98}px;font-size:38px;font-weight:700;line-height:56px"></div>`).join("");
+window.setup=voice=>{for(const s of voice){const end=s.words.at(-1)[1];S.push({...s,start:total});total+=LEAD+end+(s.name=="next"?2.6:GAP);S.at(-1).stop=total;
+ // One caption per phrase. Very short phrases join the one before, long ones split in half.
+ const plain=s.text.split(" ");let parts=[],c=[];plain.forEach((w,i)=>{c.push(i);if(/[.,:?]$/.test(w)&&!/^[AP]\.[MI]\.$/.test(w)||i==plain.length-1||w=="A.M."){const last=parts.at(-1);if(c.length<3&&last&&last.length+c.length<=8&&!/[.?]$/.test(plain[last.at(-1)]))last.push(...c);else parts.push(c);c=[]}});
+ parts=parts.flatMap(p=>p.length>8?[p.slice(0,Math.ceil(p.length/2)),p.slice(Math.ceil(p.length/2))]:[p]);
+ S.at(-1).caps=parts.map(p=>[s.words[p[0]][0],s.words[p.at(-1)][1],p.map(i=>plain[i]).join(" ").replace("A.M.","AM.").replace("A.I.","AI")]);S.at(-1).match=plain.length==s.words.length}
+ return{total,starts:S.map(s=>[s.name,s.start,s.match]),caps:S.flatMap(s=>s.caps.map(c=>c[2]))}};
+const pop=(el,p,dy=28)=>{el.style.opacity=ease(p);el.style.transform=`translateY(${(1-ease(p))*dy}px)`};
+window.render=t=>{const s=S.find(s=>t<s.stop)||S.at(-1),u=t-s.start-LEAD;
+ const at=(w,n=0)=>{const m=s.words.filter(x=>x[2].toLowerCase().startsWith(w));if(!m[n])throw Error(s.name+": "+w);return m[n][0]},on=(id,x,d=.5,dy)=>pop($(id),(u-x)/d,dy);
+ document.querySelectorAll(".scene").forEach(e=>e.style.display=e.id==s.name?"block":"none");
+ const scene=$(s.name);scene.style.opacity=s.start==0?1:ease((t-s.start)/.3);document.body.style.background=scene.classList.contains("dark")?"#0e1614":"#f4f7f5";
+ const c=[...s.caps].reverse().find(c=>u>=c[0]-.1);$("cap").innerHTML=c&&u<c[1]+.7?`<span></span>`:"";if($("cap").firstChild)$("cap").firstChild.textContent=c[2];
+ if(s.name=="alarm"){const a=-70+ease((u-.8)/1.6)*145+(u>2.4?Math.sin(u*22)*2:0);$("needle").setAttribute("transform",`rotate(${a} 370 285)`);$("lamp").setAttribute("opacity",u>1?.35+.65*Math.abs(Math.sin(u*4)):.2);
+  pop(scene.querySelector("[data-in]"),(u-at("alarm"))/.5);const x=at("tried");on("try1",x);on("try2",at("twice"));on("f1",at("failed"),.4,10);on("f2",at("both"),.4,10)}
+ if(s.name=="scattered"){const m=at("manuals"),r=at("repair"),k=ease((u+.3)/1.2);for(const[i,x,rot,d]of[["d1",m,-4,-1],["d2",r,3,1]]){const e=$(i);e.style.opacity=k;e.style.transform=`translateX(${(1-k)*-d*260}px) rotate(${rot*k}deg) scale(${1+.04*ease((u-x)/.4)})`;e.style.borderColor=u>x?"#0b6350":"#cfdad5"}}
+ if(s.name=="agent"){on("q",at("ask"));on("ag",at("agent",1));const T={w0:at("agent",1)-.3,w1:at("manuals")-.3,w2:at("repair")-.3,w3:at("knowledge")-.3};for(const i in T){const e=$(i),L=e.getTotalLength();e.style.strokeDasharray=L;e.style.strokeDashoffset=L*(1-ease((u-T[i])/.6));e.style.opacity=u>T[i]?1:0}on("n1",at("manuals"));on("n2",at("repair"));on("n3",at("knowledge"))}
+ if(s.name=="answer"){{const x=Math.min(1,Math.max(0,(u-.5)/1.4)),k=x*x*(3-2*x);$("zoom").style.transform=`translateY(${-k*($("zoom").offsetHeight-816)}px)`};on("ax",at("answers"));on("ay",at("if"))}
+ if(s.name=="approve"){on("p1",at("approve"));on("p2",at("only"));on("p3",at("rule"))}
+ if(s.name=="results"){document.querySelectorAll(".bar").forEach((b,i)=>{const p=ease((u-.3-i*.12)/1),v=+b.dataset.v;b.style.width=p*v*24+"px";b.style.background=u>at("best")&&v==11?"#0b6350":"#9fb8ae";const n=b.nextElementSibling;n.style.left=470+p*v*24+16+"px";n.textContent=Math.round(p*v)});on("r1",at("search"));on("r2",at("sql"))}
+ if(s.name=="next"){$("fix").setAttribute("stroke-dashoffset",-t*60);$("fix").style.opacity=ease((u-at("fix"))/.5);on("gh",at("code"))}
+};</script></body></html>

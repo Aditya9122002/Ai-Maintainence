@@ -33,7 +33,7 @@ uv run pytest
 
 For the knowledge graph, unpack [Neo4j Community 5.26](https://neo4j.com/deployment-center/) and a [Java 21 runtime](https://adoptium.net) into `.neo4j`, then run `scripts/neo4j_server.py init` and `start`, and `scripts/load.py` again. Without Neo4j, everything else still works.
 
-To use the manuals, download the three PDFs below into `data/raw/manuals` as `doe_pump_sourcebook.pdf`, `doe_motor_handbook.pdf` and `doe_om_guide.pdf`, then run `uv run python scripts/extract_manuals.py`. The first question then takes a long time, because every passage is embedded once.
+To use the manuals, download the four PDFs below into `data/raw/manuals` as `doe_pump_sourcebook.pdf`, `doe_motor_handbook.pdf`, `doe_om_guide.pdf` and `army_tm_5_692_1.pdf`, then run `uv run python scripts/extract_manuals.py`. The first question then takes a long time, because every passage is embedded once. A manual added later only processes itself.
 
 | What | Command |
 |---|---|
@@ -52,5 +52,6 @@ The page and the API need `API_KEYS` in `.env`. See `.env.example`. Sign in with
 | Sensor and failure links in `sensor_facts.csv` | Derived from FailureSensorIQ in [AssetOpsBench](https://huggingface.co/datasets/ibm-research/AssetOpsBench) by IBM, Apache-2.0 (code and dataset both). Changed: questions were turned into facts |
 | **Everything else in `data/synthetic`** | **Synthetic.** Invented for this project, including all machines, work orders and chiller sensor links |
 | [Pump sourcebook](https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf), [motor guide](https://www.energy.gov/sites/prod/files/2014/04/f15/amo_motors_handbook_web.pdf), [O&M guide](https://www.energy.gov/sites/prod/files/2020/04/f74/omguide_complete_w-eo-disclaimer.pdf) | US Department of Energy. Some were written by contractors, and the reuse terms have not been checked, so the PDFs and their text are not in this repo |
+| [TM 5-692-1](https://www.wbdg.org/FFC/ARMYCOE/COETM/tm_5_692_1.pdf) | Department of the Army TM 5-692-1, Maintenance of Mechanical and Electrical Equipment at Command, Control, Communications, Computer, Intelligence, Surveillance, and Reconnaissance (C4ISR) Facilities - Recommended Maintenance Practices, 22 July 2005. States that it is public property and not subject to copyright, except where noted. Added after the comparison above, so those scores do not include it |
 
 IBM's repo has its own MCP servers. The ones here were written separately.

@@ -9,6 +9,7 @@ import hashlib
 import json
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from itertools import groupby
 
 import numpy as np
 
@@ -96,7 +97,9 @@ def _vectors(chunks: list[Chunk], name: str) -> np.ndarray:
 
 def build_index(with_records: bool = False) -> SearchIndex:
     chunks = manual_chunks(ROOT / "data/raw/manuals")
-    vectors = _vectors(chunks, "manuals")
+    # One vector file per manual, so adding a manual only embeds the new one.
+    docs = [list(group) for _, group in groupby(chunks, key=lambda c: c.source.split(" p.")[0])]
+    vectors = np.vstack([_vectors(doc, doc[0].source.split(" p.")[0]) for doc in docs])
     if with_records:
         records = record_chunks()
         chunks, vectors = chunks + records, np.vstack([vectors, _vectors(records, "records")])

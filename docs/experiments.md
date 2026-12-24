@@ -48,3 +48,18 @@ Repeat runs, a full retrieval hit rate, and a check that each cited source suppo
 2. Explain dates and relationship directions better in the graph schema, then rerun C.
 3. Try a stronger model, with everything else the same.
 4. Grow to 50 questions, with a new held-out set, and run each version three times.
+
+## Check, 2026-12-24: a fourth manual
+
+Added the US Army manual TM 5-692-1 (261 pages, 479 passages). The index grew from 1,493 to 1,972 manual passages. **The scores above were measured without it.** v1 and A must be scored again before comparing them with a later run. D also has the manual search tool, but never chose it.
+
+Two questions with the same answer (4 F, page 86), asked once each through version A, which reads the top 5 passages:
+
+| Question | Page 86 rank: vector / keyword / hybrid | Answer |
+|---|---|---|
+| "What temperature difference suggests dirty condenser tubes?" | not in top 60 / 3 / 16 | Wrong: "yes" |
+| "For a centrifugal chiller, how large can the difference between water outlet and refrigerant outlet temperature be before condenser tubes are considered fouled?" | 1 / 1 / 1 | "4 F", correct, but it cited the wrong page (O&M guide p.174) |
+
+- Short everyday wording failed in retrieval, before the model answered. The table on page 86 mixes many tasks in one passage, which may be why its vector is a poor match.
+- Rank fusion made keyword search's good result worse, because vector search missed the page.
+- The code only checks that a cited source was among the retrieved passages, not that it supports the answer.

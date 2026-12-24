@@ -29,3 +29,6 @@ results/
 
 # Private study guide with interview answers
 learn/
+
+# Temporary video files
+video/build/
