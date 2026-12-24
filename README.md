@@ -16,6 +16,8 @@ One run with a 3B local model. The limits and causes are in [docs/experiments.md
 
 This is a learning project, built with heavy help from an AI coding assistant. It is not for use on real equipment.
 
+![Architecture: an agent answers questions using three tools, and work orders need human approval](docs/architecture.svg)
+
 ## Run it
 
 You need [uv](https://docs.astral.sh/uv/), PostgreSQL 16 installed, and [Ollama](https://ollama.com) with `llama3.2:3b` and `nomic-embed-text`. No Docker and no paid API.
@@ -36,6 +38,8 @@ To use the manuals, download the three PDFs below into `data/raw/manuals` as `do
 | What | Command |
 |---|---|
 | Start the web page at http://localhost:8000 (API docs at `/docs`) | `uv run uvicorn maintenance_agent.api:app` |
+| Start or stop the databases | `uv run python scripts/dev.py start`, `graph` or `stop` |
+| Try one part at a time | `uv run python scripts/try.py` |
 | Score a version (`v0 v1 a b c d`) | `uv run python scripts/evaluate.py b` |
 | Start an MCP server | `uv run python -m maintenance_agent.mcp_servers evidence` |
 

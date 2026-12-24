@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="930" viewBox="0 0 1240 930" role="img" aria-labelledby="ti de">
+<title id="ti">Maintenance agent architecture</title>
+<desc id="de">Engineers and approvers use a web page that calls the API. Questions go to an agent that uses an LLM and three tools: manual search, SQL and a graph. Work order drafts need human approval before they are saved.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#56645e"/></marker></defs>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#1a2320}.h{font-size:26px;font-weight:700}.t{font-size:17px;font-weight:600;text-anchor:middle}.s{font-size:14px;fill:#4a5752;text-anchor:middle}.l{font-size:15px;font-weight:600;fill:#4a5752}</style>
+<rect width="1240" height="930" fill="#fbfcfb"/>
+<rect x="40" y="390" width="720" height="420" rx="12" fill="#eef2f0" stroke="#c9d3ce"/>
+<rect x="800" y="390" width="400" height="420" rx="12" fill="#eef2f0" stroke="#c9d3ce"/>
+<text x="40" y="46" class="h">Maintenance agent architecture</text>
+<text x="60" y="420" class="l" text-anchor="start">Answering a question</text>
+<text x="1180" y="420" class="l" text-anchor="end">Approving a work order</text>
+<rect x="240" y="76" width="200" height="54" rx="8" fill="#ffffff" stroke="#6b7772" stroke-width="2"/>
+<text x="340.0" y="109.0" class="t">Engineer</text>
+<rect x="800" y="76" width="200" height="54" rx="8" fill="#ffffff" stroke="#6b7772" stroke-width="2"/>
+<text x="900.0" y="109.0" class="t">Approver</text>
+<path d="M340 130V172" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M900 130V172" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="176" width="760" height="56" rx="8" fill="#ffffff" stroke="#0b6350" stroke-width="2"/>
+<text x="620.0" y="201.0" class="t">Web page</text>
+<text x="620.0" y="222.0" class="s">HTML and JavaScript</text>
+<path d="M620 232V272" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="276" width="760" height="70" rx="8" fill="#ffffff" stroke="#0b6350" stroke-width="2"/>
+<text x="620.0" y="308.0" class="t">API (FastAPI)</text>
+<text x="620.0" y="329.0" class="s">Checks the key and role, limits requests</text>
+<path d="M1000 311H1036" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1040" y="276" width="160" height="70" rx="8" fill="#e9eef7" stroke="#3d5f94" stroke-width="2"/>
+<text x="1120.0" y="308.0" class="t">Audit log</text>
+<text x="1120.0" y="329.0" class="s">PostgreSQL</text>
+<path d="M450 346V436" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M960 346V436" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="440" width="190" height="80" rx="8" fill="#e3f3ee" stroke="#0b6350" stroke-width="2"/>
+<text x="155.0" y="477.0" class="t">LLM</text>
+<text x="155.0" y="498.0" class="s">Llama 3.2 3B in Ollama</text>
+<rect x="310" y="440" width="290" height="80" rx="8" fill="#e3f3ee" stroke="#0b6350" stroke-width="2"/>
+<text x="455.0" y="477.0" class="t">Agent (LangGraph)</text>
+<text x="455.0" y="498.0" class="s">Picks a tool, up to 3 steps</text>
+<path d="M256 480H304" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M450 520V550M165 550H640" fill="none" stroke="#56645e" stroke-width="2"/>
+<path d="M165 550V576" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M405 550V576" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M640 550V576" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="580" width="210" height="74" rx="8" fill="#ffffff" stroke="#0b6350" stroke-width="2"/>
+<text x="165.0" y="614.0" class="t">Manual search</text>
+<text x="165.0" y="635.0" class="s">Vectors + keywords</text>
+<rect x="300" y="580" width="210" height="74" rx="8" fill="#ffffff" stroke="#0b6350" stroke-width="2"/>
+<text x="405.0" y="614.0" class="t">SQL tool</text>
+<text x="405.0" y="635.0" class="s">Read-only user</text>
+<rect x="540" y="580" width="200" height="74" rx="8" fill="#ffffff" stroke="#0b6350" stroke-width="2"/>
+<text x="640.0" y="614.0" class="t">Graph tool</text>
+<text x="640.0" y="635.0" class="s">Checked Cypher</text>
+<path d="M165 654V702" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M405 654V702" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M640 654V702" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="60" y="706" width="210" height="78" rx="8" fill="#e9eef7" stroke="#3d5f94" stroke-width="2"/>
+<text x="165.0" y="742.0" class="t">Equipment manuals</text>
+<text x="165.0" y="763.0" class="s">3 public PDFs</text>
+<rect x="300" y="706" width="210" height="78" rx="8" fill="#e9eef7" stroke="#3d5f94" stroke-width="2"/>
+<text x="405.0" y="742.0" class="t">Repair records</text>
+<text x="405.0" y="763.0" class="s">PostgreSQL</text>
+<rect x="540" y="706" width="200" height="78" rx="8" fill="#e9eef7" stroke="#3d5f94" stroke-width="2"/>
+<text x="640.0" y="742.0" class="t">Knowledge graph</text>
+<text x="640.0" y="763.0" class="s">Neo4j</text>
+<rect x="830" y="440" width="340" height="74" rx="8" fill="#ffffff" stroke="#0b6350" stroke-width="2"/>
+<text x="1000.0" y="474.0" class="t">Draft</text>
+<text x="1000.0" y="495.0" class="s">Not a work order yet</text>
+<path d="M1000 514V566" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="830" y="570" width="340" height="84" rx="8" fill="#fdf0dc" stroke="#a35c00" stroke-width="2"/>
+<text x="1000.0" y="609.0" class="t">Human approval</text>
+<text x="1000.0" y="630.0" class="s">Approvers only. Engineers are refused.</text>
+<path d="M1000 654V702" fill="none" stroke="#56645e" stroke-width="2" marker-end="url(#a)"/>
+<text x="1014" y="684" class="s" style="text-anchor:start">approved</text>
+<rect x="830" y="706" width="340" height="78" rx="8" fill="#e9eef7" stroke="#3d5f94" stroke-width="2"/>
+<text x="1000.0" y="742.0" class="t">Approved work orders</text>
+<text x="1000.0" y="763.0" class="s">PostgreSQL</text>
+<rect x="40" y="838" width="1160" height="62" rx="12" fill="none" stroke="#6b7772" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="620" y="864" class="t">MCP servers for other AI apps</text><text x="620" y="886" class="s">They can search manuals, read records and create drafts. They cannot approve.</text>
+</svg>

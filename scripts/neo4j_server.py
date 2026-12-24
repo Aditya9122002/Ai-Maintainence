@@ -67,8 +67,16 @@ def start() -> None:
 
 
 def stop() -> None:
-    # Only the process tree we started, using the ID we saved.
-    subprocess.run(["taskkill", "/PID", PID.read_text(), "/T", "/F"], check=True)
+    """Stop only our own server. After a restart, Windows may give the saved ID to another program,
+    so check what the process is before ending it."""
+    if not PID.exists():
+        return print("Neo4j was not started by this script")
+    pid = int(PID.read_text())
+    query = f"(Get-CimInstance Win32_Process -Filter 'ProcessId={pid}').CommandLine"
+    shell = ["powershell", "-NoProfile", "-Command", query]
+    command = subprocess.run(shell, capture_output=True, text=True, timeout=30).stdout
+    if str(FOLDER).lower() in command.lower():
+        subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], check=True, capture_output=True)
     PID.unlink()
 
 

@@ -1,10 +1,23 @@
 import os
 
 import pytest
+from neo4j.exceptions import ServiceUnavailable
 
 from maintenance_agent import graph
 
-needs_neo4j = pytest.mark.skipif("NEO4J_PASSWORD" not in os.environ, reason="no Neo4j")
+
+def neo4j_is_running() -> bool:
+    if "NEO4J_PASSWORD" not in os.environ:
+        return False
+    try:
+        with graph.connect() as driver:
+            driver.verify_connectivity()
+        return True
+    except ServiceUnavailable:
+        return False
+
+
+needs_neo4j = pytest.mark.skipif(not neo4j_is_running(), reason="Neo4j is not running")
 
 
 @pytest.mark.parametrize(

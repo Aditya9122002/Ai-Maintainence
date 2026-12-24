@@ -1,24 +1,29 @@
 # Progress
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ## Where we are
 
-- **Built:** all main parts, first comparison done ([results](docs/experiments.md))
-- **Next action:** first commit and push, then learn the project from the beginning
+- **Built:** all main parts and the web page, first comparison done ([results](docs/experiments.md)). Pushed to GitHub, CI passes
+- **Next action:** learn the project from the beginning, lesson 1 of the study guide in `learn/index.html` (kept on the laptop only)
 
 Aditya chose to build first and learn afterwards. Claude wrote the code, so nothing below counts as understood until Aditya has explained it.
 
 ## Learning checklist
 
-- [ ] 1. Data and commands
-- [ ] 2. Scoring
-- [ ] 3. Document search
-- [ ] 4. SQL and safety
-- [ ] 5. Knowledge graph, and [10 Cypher queries by hand](docs/graph_questions.md)
-- [ ] 6. Agent and LangGraph
-- [ ] 7. Approval, MCP and API
-- [ ] 8. Results and mock interview
+- [ ] 1. Start the project
+- [ ] 2. The problem
+- [ ] 3. The data
+- [ ] 4. Questions and scoring
+- [ ] 5. The LLM
+- [ ] 6. Document search
+- [ ] 7. SQL and safety
+- [ ] 8. Knowledge graph, with [10 Cypher queries by hand](docs/graph_questions.md)
+- [ ] 9. Agent and LangGraph, then fix its tool choice
+- [ ] 10. Approval
+- [ ] 11. API and MCP
+- [ ] 12. Testing and deployment (deployment is design only)
+- [ ] 13. Results and mock interview
 
 ## I can explain
 

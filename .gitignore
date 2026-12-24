@@ -26,3 +26,6 @@ Thumbs.db
 
 # Raw results contain passages from the manuals. The scores are in docs/experiments.md
 results/
+
+# Private study guide with interview answers
+learn/

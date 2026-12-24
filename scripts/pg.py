@@ -30,6 +30,10 @@ def start() -> None:
     run(str(BIN / "pg_ctl"), "-D", str(DATA), "-l", log, "-o", options, "-w", "start")
 
 
+def stop() -> None:
+    run(str(BIN / "pg_ctl"), "-D", str(DATA), "-m", "fast", "-w", "stop")
+
+
 def init() -> None:
     if DATA.exists():
         sys.exit(f"{DATA} already exists, nothing changed")
@@ -67,6 +71,6 @@ if __name__ == "__main__":
     elif command == "start":
         start()
     elif command == "stop":
-        run(str(BIN / "pg_ctl"), "-D", str(DATA), "-m", "fast", "-w", "stop")
+        stop()
     else:
         sys.exit(__doc__)
